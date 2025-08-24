@@ -14,15 +14,16 @@
         app:layout_constraintTop_toTopOf="parent"
         app:srcCompat="@drawable/onb2" />
 
+
     <com.google.android.material.button.MaterialButton
         android:id="@+id/on1"
         android:layout_width="250dp"
         android:layout_height="78dp"
         android:fontFamily="sans-serif-medium"
-        android:text="Next"
+        android:text="@string/Next"
         android:textColor="#FFFFFF"
         android:textSize="20sp"
-        app:backgroundTint="#FFA726"
+        app:backgroundTint="@color/next"
         app:cornerRadius="20dp"
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintEnd_toEndOf="parent"

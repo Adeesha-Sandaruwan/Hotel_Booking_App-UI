@@ -1,5 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <color name="black">#FF000000</color>
+    <color name="header_g1">#FF6F61</color>
+    <color name="header_g2">#FF9472</color>
+    <color name="header_g3">#FFD17A</color>
     <color name="white">#FFFFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="next">#FFA726</color>
+    <color name="blue">#2196F3</color>
+    <color name="purple_500">#6200EE</color>
 </resources>

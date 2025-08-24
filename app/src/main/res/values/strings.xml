@@ -1,3 +1,19 @@
 <resources>
     <string name="app_name">My Application test tute 4</string>
+    <string name="Hotel_Details">Hotel Details 📒</string>
+    <string name="booking">My Bookings 🗓️</string>
+    <string name="reset">Reset Password</string>
+    <string name="welcome">Welcome !</string>
+    <string name="notify">Notifications</string>
+    <string name="Next">Next</string>
+    <string name="name">David Beckham</string>
+    <string name="rec">Booking Receipt</string>
+    <string name="backhome">Back to Home</string>
+    <string name="redeem">Redeem Now 💯</string>
+    <string name="rewards">My Rewards 🎁</string>
+    <string name="create_account">Create Account</string>
+    <string name="wish">My Wishlist 💖</string>
+    <string name="hello">Hello !</string>
+    <string name="GetStarted">Get Started</string>
+    <string name="book">Book this hotel</string>
 </resources>

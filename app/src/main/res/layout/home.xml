@@ -1,292 +1,583 @@
 <?xml version="1.0" encoding="utf-8"?>
-<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
     xmlns:tools="http://schemas.android.com/tools"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:orientation="vertical"
-    android:background="#F5F5F5"
     tools:context=".HomeActivity">
 
-    <!-- Gradient Header -->
-    <LinearLayout
+    <ScrollView
         android:layout_width="match_parent"
-        android:layout_height="160dp"
-        android:orientation="vertical"
-        android:padding="16dp"
-        android:background="@drawable/header_gradient">
+        android:layout_height="match_parent"
+        android:layout_above="@id/bottomNavigationView"
+        android:fillViewport="true">
 
-        <TextView
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:text="Hello, Adeesha 👋"
-            android:textColor="@android:color/white"
-            android:textSize="22sp"
-            android:textStyle="bold" />
-
-        <TextView
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:text="Where would you like to go?"
-            android:textColor="@android:color/white"
-            android:textSize="16sp"
-            android:layout_marginTop="4dp" />
-
-        <!-- Search Bar -->
         <LinearLayout
             android:layout_width="match_parent"
-            android:layout_height="45dp"
-            android:orientation="horizontal"
-            android:background="@android:color/white"
-            android:layout_marginTop="16dp"
-            android:paddingHorizontal="12dp"
-            android:gravity="center_vertical"
-            android:layout_marginBottom="8dp"
-            android:backgroundTint="@android:color/white"
-            android:layout_gravity="center"
-            android:backgroundTintMode="src_in"
-            android:layout_marginStart="0dp"
-            android:layout_marginEnd="0dp"
-            android:background="@drawable/search_bg">
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingBottom="16dp">
 
-            <ImageView
-                android:layout_width="20dp"
-                android:layout_height="20dp"
-                android:src="@drawable/ic_search"
-                android:tint="#888" />
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="221dp"
+                android:background="@drawable/header_gradient"
+                android:orientation="vertical"
+                android:padding="35dp">
+
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/hello"
+                    android:textColor="@android:color/white"
+                    android:textSize="22sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="4dp"
+                    android:text="Where would you like to go?"
+                    android:textColor="@android:color/white"
+                    android:textSize="16sp" />
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="45dp"
+                    android:layout_gravity="center"
+                    android:layout_marginTop="16dp"
+                    android:background="@drawable/search_bg"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal"
+                    android:paddingHorizontal="12dp">
+
+                    <ImageView
+                        android:id="@+id/imageView39"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:src="@drawable/ic_fas_search" />
+
+                    <EditText
+                        android:id="@+id/searchInput"
+                        android:layout_width="328dp"
+                        android:layout_height="68dp"
+                        android:layout_marginStart="8dp"
+                        android:layout_weight="1"
+                        android:background="@android:color/transparent"
+                        android:hint="Search for hotels..."
+                        android:imeOptions="actionSearch"
+                        android:inputType="text"
+                        android:singleLine="true"
+                        android:textColor="#888"
+                        android:textColorHint="#888" />
+                </LinearLayout>
+            </LinearLayout>
+
+            <HorizontalScrollView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:scrollbars="none">
+
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:paddingHorizontal="12dp">
+
+                    <LinearLayout
+                        android:layout_width="80dp"
+                        android:layout_height="100dp"
+                        android:layout_margin="6dp"
+                        android:background="@drawable/category_bg"
+                        android:gravity="center"
+                        android:orientation="vertical">
+
+                        <ImageView
+                            android:id="@+id/imageView44"
+                            android:layout_width="55dp"
+                            android:layout_height="58dp"
+                            android:src="@drawable/diamond" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="5dp"
+                            android:text="luxury "
+                            android:textColor="#000"
+                            android:textSize="14sp" />
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:layout_width="80dp"
+                        android:layout_height="100dp"
+                        android:layout_margin="6dp"
+                        android:background="@drawable/category_bg"
+                        android:gravity="center"
+                        android:orientation="vertical">
+
+                        <ImageView
+                            android:id="@+id/imageView43"
+                            android:layout_width="42dp"
+                            android:layout_height="56dp"
+                            android:src="@drawable/travelling" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="5dp"
+                            android:text="Air port"
+                            android:textColor="#000"
+                            android:textSize="14sp" />
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:layout_width="80dp"
+                        android:layout_height="100dp"
+                        android:layout_margin="6dp"
+                        android:background="@drawable/category_bg"
+                        android:gravity="center"
+                        android:orientation="vertical">
+
+                        <ImageView
+                            android:id="@+id/imageView45"
+                            android:layout_width="43dp"
+                            android:layout_height="56dp"
+                            android:src="@drawable/resort" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="5dp"
+                            android:text="resorts"
+                            android:textColor="#000"
+                            android:textSize="14sp" />
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:layout_width="80dp"
+                        android:layout_height="100dp"
+                        android:layout_margin="6dp"
+                        android:background="@drawable/category_bg"
+                        android:gravity="center"
+                        android:orientation="vertical">
+
+                        <ImageView
+                            android:id="@+id/imageView46"
+                            android:layout_width="48dp"
+                            android:layout_height="48dp"
+                            android:src="@drawable/destination" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="5dp"
+                            android:text="Tours"
+                            android:textColor="#000"
+                            android:textSize="14sp" />
+                    </LinearLayout>
+                </LinearLayout>
+            </HorizontalScrollView>
 
             <TextView
-                android:layout_width="wrap_content"
+                android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:text="Search for hotels, taxis..."
-                android:textColor="#888"
-                android:layout_marginStart="8dp" />
-        </LinearLayout>
-    </LinearLayout>
+                android:layout_margin="12dp"
+                android:text="Popular Hotels"
+                android:textSize="18sp"
+                android:textStyle="bold" />
 
-    <!-- Category Buttons -->
-    <HorizontalScrollView
+            <HorizontalScrollView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:scrollbars="none">
+
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:paddingHorizontal="12dp">
+
+                    <LinearLayout
+                        android:layout_width="160dp"
+                        android:layout_height="180dp"
+                        android:layout_margin="8dp"
+                        android:background="@drawable/card_bg"
+                        android:elevation="4dp"
+                        android:orientation="vertical">
+
+                        <ImageView
+                            android:id="@+id/book_hotel"
+                            android:layout_width="match_parent"
+                            android:layout_height="108dp"
+                            android:src="@drawable/beach" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_margin="5dp"
+                            android:text="Beach View Hotel"
+                            android:textSize="14sp"
+                            android:textStyle="bold" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginStart="5dp"
+                            android:text="$120/night"
+                            android:textColor="#777" />
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:layout_width="168dp"
+                        android:layout_height="180dp"
+                        android:layout_margin="8dp"
+                        android:background="@drawable/card_bg"
+                        android:elevation="4dp"
+                        android:orientation="vertical">
+
+                        <ImageView
+                            android:id="@+id/imageView53"
+                            android:layout_width="match_parent"
+                            android:layout_height="108dp"
+                            android:src="@drawable/city" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_margin="5dp"
+                            android:text="City Lights Inn"
+                            android:textSize="14sp"
+                            android:textStyle="bold" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginStart="5dp"
+                            android:text="$90/night"
+                            android:textColor="#777" />
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:layout_width="160dp"
+                        android:layout_height="180dp"
+                        android:layout_margin="8dp"
+                        android:background="@drawable/card_bg"
+                        android:elevation="4dp"
+                        android:orientation="vertical">
+
+                        <ImageView
+                            android:id="@+id/imageView56"
+                            android:layout_width="match_parent"
+                            android:layout_height="114dp"
+                            android:src="@drawable/millenium" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_margin="5dp"
+                            android:text="Millenium Hotel"
+                            android:textSize="14sp"
+                            android:textStyle="bold" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginStart="5dp"
+                            android:text="$299/night"
+                            android:textColor="#777" />
+                    </LinearLayout>
+                    <LinearLayout
+                        android:layout_width="160dp"
+                        android:layout_height="180dp"
+                        android:layout_margin="8dp"
+                        android:background="@drawable/card_bg"
+                        android:elevation="4dp"
+                        android:orientation="vertical">
+
+                        <ImageView
+                            android:id="@+id/imageView57"
+                            android:layout_width="match_parent"
+                            android:layout_height="115dp"
+                            android:src="@drawable/capathrone" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_margin="5dp"
+                            android:text="Capathrone Hotel"
+                            android:textSize="14sp"
+                            android:textStyle="bold" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginStart="5dp"
+                            android:text="$500/night"
+                            android:textColor="#777" />
+                    </LinearLayout>
+                </LinearLayout>
+            </HorizontalScrollView>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_margin="12dp"
+                android:text="Top Rated Hotels"
+                android:textSize="18sp"
+                android:textStyle="bold" />
+
+            <HorizontalScrollView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:scrollbars="none">
+
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:paddingHorizontal="12dp">
+
+                    <LinearLayout
+                        android:layout_width="160dp"
+                        android:layout_height="180dp"
+                        android:layout_margin="8dp"
+                        android:background="@drawable/card_bg"
+                        android:elevation="4dp"
+                        android:orientation="vertical">
+
+                        <ImageView
+                            android:id="@+id/imageView61"
+                            android:layout_width="match_parent"
+                            android:layout_height="108dp"
+                            android:src="@drawable/luxury_palace" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_margin="5dp"
+                            android:text="Luxury Palace"
+                            android:textSize="14sp"
+                            android:textStyle="bold" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginStart="5dp"
+                            android:text="$450/night"
+                            android:textColor="#777" />
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:layout_width="168dp"
+                        android:layout_height="180dp"
+                        android:layout_margin="8dp"
+                        android:background="@drawable/card_bg"
+                        android:elevation="4dp"
+                        android:orientation="vertical">
+
+                        <ImageView
+                            android:id="@+id/imageView62"
+                            android:layout_width="match_parent"
+                            android:layout_height="112dp"
+                            android:src="@drawable/grand_hall" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_margin="5dp"
+                            android:text="Grand Hall Resort"
+                            android:textSize="14sp"
+                            android:textStyle="bold" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginStart="5dp"
+                            android:text="$380/night"
+                            android:textColor="#777" />
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:layout_width="160dp"
+                        android:layout_height="180dp"
+                        android:layout_margin="8dp"
+                        android:background="@drawable/card_bg"
+                        android:elevation="4dp"
+                        android:orientation="vertical">
+
+                        <ImageView
+                            android:id="@+id/imageView63"
+                            android:layout_width="match_parent"
+                            android:layout_height="112dp"
+                            android:src="@drawable/eco_retreat" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_margin="5dp"
+                            android:text="Eco Retreat"
+                            android:textSize="14sp"
+                            android:textStyle="bold" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginStart="5dp"
+                            android:text="$300/night"
+                            android:textColor="#777" />
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:layout_width="160dp"
+                        android:layout_height="180dp"
+                        android:layout_margin="8dp"
+                        android:background="@drawable/card_bg"
+                        android:elevation="4dp"
+                        android:orientation="vertical">
+
+                        <ImageView
+                            android:id="@+id/imageView64"
+                            android:layout_width="match_parent"
+                            android:layout_height="115dp"
+                            android:src="@drawable/skyline_tower" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_margin="5dp"
+                            android:text="Skyline Tower Hotel"
+                            android:textSize="14sp"
+                            android:textStyle="bold" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginStart="5dp"
+                            android:text="$520/night"
+                            android:textColor="#777" />
+                    </LinearLayout>
+                </LinearLayout>
+            </HorizontalScrollView>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_margin="12dp"
+                android:text="Family Hotels"
+                android:textSize="18sp"
+                android:textStyle="bold" />
+
+            <HorizontalScrollView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:scrollbars="none">
+
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:paddingHorizontal="12dp">
+
+                    <LinearLayout
+                        android:layout_width="160dp"
+                        android:layout_height="180dp"
+                        android:layout_margin="8dp"
+                        android:background="@drawable/card_bg"
+                        android:elevation="4dp"
+                        android:orientation="vertical">
+
+                        <ImageView
+                            android:layout_width="match_parent"
+                            android:layout_height="108dp"
+                            android:src="@drawable/family_resort" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_margin="5dp"
+                            android:text="Family Resort"
+                            android:textSize="14sp"
+                            android:textStyle="bold" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginStart="5dp"
+                            android:text="$200/night"
+                            android:textColor="#777" />
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:layout_width="160dp"
+                        android:layout_height="180dp"
+                        android:layout_margin="8dp"
+                        android:background="@drawable/card_bg"
+                        android:elevation="4dp"
+                        android:orientation="vertical">
+
+                        <ImageView
+                            android:layout_width="match_parent"
+                            android:layout_height="108dp"
+                            android:src="@drawable/kids_friendly" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_margin="5dp"
+                            android:text="Kids Friendly Inn"
+                            android:textSize="14sp"
+                            android:textStyle="bold" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginStart="5dp"
+                            android:text="$150/night"
+                            android:textColor="#777" />
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:layout_width="160dp"
+                        android:layout_height="180dp"
+                        android:layout_margin="8dp"
+                        android:background="@drawable/card_bg"
+                        android:elevation="4dp"
+                        android:orientation="vertical">
+
+                        <ImageView
+                            android:layout_width="match_parent"
+                            android:layout_height="108dp"
+                            android:src="@drawable/family_suites" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_margin="5dp"
+                            android:text="Happy Family Suites"
+                            android:textSize="14sp"
+                            android:textStyle="bold" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginStart="5dp"
+                            android:text="$180/night"
+                            android:textColor="#777" />
+                    </LinearLayout>
+                </LinearLayout>
+            </HorizontalScrollView>
+        </LinearLayout>
+    </ScrollView>
+
+    <com.google.android.material.bottomnavigation.BottomNavigationView
+        android:id="@+id/bottomNavigationView"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:scrollbars="none"
-        android:layout_marginTop="8dp">
-
-        <LinearLayout
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:orientation="horizontal"
-            android:paddingHorizontal="12dp">
-
-            <!-- Category Item -->
-            <LinearLayout
-                android:layout_width="80dp"
-                android:layout_height="100dp"
-                android:orientation="vertical"
-                android:gravity="center"
-                android:layout_margin="6dp"
-                android:background="@drawable/category_bg">
-
-                <ImageView
-                    android:layout_width="40dp"
-                    android:layout_height="40dp"
-                    android:src="@drawable/ic_flight"
-                    android:tint="#FF6F61" />
-
-                <TextView
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:text="Flights"
-                    android:textColor="#000"
-                    android:textSize="14sp"
-                    android:layout_marginTop="5dp" />
-            </LinearLayout>
-
-            <LinearLayout
-                android:layout_width="80dp"
-                android:layout_height="100dp"
-                android:orientation="vertical"
-                android:gravity="center"
-                android:layout_margin="6dp"
-                android:background="@drawable/category_bg">
-
-                <ImageView
-                    android:layout_width="40dp"
-                    android:layout_height="40dp"
-                    android:src="@drawable/ic_hotel"
-                    android:tint="#FF6F61" />
-
-                <TextView
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:text="Hotels"
-                    android:textColor="#000"
-                    android:textSize="14sp"
-                    android:layout_marginTop="5dp" />
-            </LinearLayout>
-
-            <LinearLayout
-                android:layout_width="80dp"
-                android:layout_height="100dp"
-                android:orientation="vertical"
-                android:gravity="center"
-                android:layout_margin="6dp"
-                android:background="@drawable/category_bg">
-
-                <ImageView
-                    android:layout_width="40dp"
-                    android:layout_height="40dp"
-                    android:src="@drawable/ic_taxi"
-                    android:tint="#FF6F61" />
-
-                <TextView
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:text="Taxi"
-                    android:textColor="#000"
-                    android:textSize="14sp"
-                    android:layout_marginTop="5dp" />
-            </LinearLayout>
-
-            <LinearLayout
-                android:layout_width="80dp"
-                android:layout_height="100dp"
-                android:orientation="vertical"
-                android:gravity="center"
-                android:layout_margin="6dp"
-                android:background="@drawable/category_bg">
-
-                <ImageView
-                    android:layout_width="40dp"
-                    android:layout_height="40dp"
-                    android:src="@drawable/ic_tour"
-                    android:tint="#FF6F61" />
-
-                <TextView
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:text="Tours"
-                    android:textColor="#000"
-                    android:textSize="14sp"
-                    android:layout_marginTop="5dp" />
-            </LinearLayout>
-        </LinearLayout>
-    </HorizontalScrollView>
-
-    <!-- Popular Hotels -->
-    <TextView
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:text="Popular Hotels"
-        android:textSize="18sp"
-        android:textStyle="bold"
-        android:layout_margin="12dp" />
-
-    <HorizontalScrollView
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:scrollbars="none">
-
-        <LinearLayout
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:orientation="horizontal"
-            android:paddingHorizontal="12dp">
-
-            <!-- Hotel Card -->
-            <LinearLayout
-                android:layout_width="160dp"
-                android:layout_height="200dp"
-                android:orientation="vertical"
-                android:background="@drawable/card_bg"
-                android:layout_margin="8dp"
-                android:elevation="4dp">
-
-                <ImageView
-                    android:layout_width="match_parent"
-                    android:layout_height="120dp"
-                    android:scaleType="centerCrop"
-                    android:src="@drawable/sample_hotel" />
-
-                <TextView
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:text="Beach View Hotel"
-                    android:textSize="14sp"
-                    android:textStyle="bold"
-                    android:layout_margin="5dp" />
-
-                <TextView
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:text="$120/night"
-                    android:textColor="#777"
-                    android:layout_marginStart="5dp" />
-            </LinearLayout>
-
-            <LinearLayout
-                android:layout_width="160dp"
-                android:layout_height="200dp"
-                android:orientation="vertical"
-                android:background="@drawable/card_bg"
-                android:layout_margin="8dp"
-                android:elevation="4dp">
-
-                <ImageView
-                    android:layout_width="match_parent"
-                    android:layout_height="120dp"
-                    android:scaleType="centerCrop"
-                    android:src="@drawable/sample_hotel2" />
-
-                <TextView
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:text="City Lights Inn"
-                    android:textSize="14sp"
-                    android:textStyle="bold"
-                    android:layout_margin="5dp" />
-
-                <TextView
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:text="$90/night"
-                    android:textColor="#777"
-                    android:layout_marginStart="5dp" />
-            </LinearLayout>
-        </LinearLayout>
-    </HorizontalScrollView>
-
-    <!-- Bottom Navigation -->
-    <LinearLayout
-        android:layout_width="match_parent"
-        android:layout_height="60dp"
-        android:orientation="horizontal"
-        android:background="#FFF"
-        android:gravity="space-around"
-        android:elevation="8dp"
-        android:layout_marginTop="8dp">
-
-        <ImageView
-            android:layout_width="30dp"
-            android:layout_height="30dp"
-            android:src="@drawable/ic_home"
-            android:tint="#FF6F61" />
-
-        <ImageView
-            android:layout_width="30dp"
-            android:layout_height="30dp"
-            android:src="@drawable/ic_search"
-            android:tint="#888" />
-
-        <ImageView
-            android:layout_width="30dp"
-            android:layout_height="30dp"
-            android:src="@drawable/ic_favorite"
-            android:tint="#888" />
-
-        <ImageView
-            android:layout_width="30dp"
-            android:layout_height="30dp"
-            android:src="@drawable/ic_profile"
-            android:tint="#888" />
-    </LinearLayout>
-
-</LinearLayout>
+        android:layout_alignParentBottom="true"
+        android:background="@android:color/white"
+        app:itemIconTint="@drawable/bottom_nav_colors"
+        app:itemTextColor="@drawable/bottom_nav_colors"
+        app:menu="@menu/bottom_nav_menu" />
+</RelativeLayout>

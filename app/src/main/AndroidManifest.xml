@@ -20,6 +20,24 @@
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
         </activity>
+
+        <activity android:name=".LogoActivity" android:exported="true"/>
+        <activity android:name=".Onboard1Activity" android:exported="true"/>
+        <activity android:name=".Onboard2Activity" android:exported="true"/>
+        <activity android:name=".Onboard3Activity" android:exported="true"/>
+        <activity android:name=".LoginActivity" android:exported="true" android:windowSoftInputMode="adjustResize"/>
+
+        <activity android:name=".ForgotPwActivity" android:exported="true" android:windowSoftInputMode="adjustResize"/>
+        <activity android:name=".SignupActivity" android:exported="true" android:windowSoftInputMode="adjustResize"/>
+        <activity android:name=".HomeActivity" android:exported="true" android:windowSoftInputMode="adjustResize"/>
+        <activity android:name=".BookedHotelActivity" android:exported="true"/>
+        <activity android:name=".BookingActivity" android:exported="true"/>
+
+        <activity android:name=".RecieptActivity" android:exported="true"/>
+        <activity android:name=".WishlistActivity" android:exported="true"/>
+        <activity android:name=".ProfileActivity" android:exported="true"/>
+        <activity android:name=".RewardsActivity" android:exported="true"/>
+        <activity android:name=".NotificationsActivity" android:exported="true"/>
     </application>
 
 </manifest>

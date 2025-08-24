@@ -1,105 +1,146 @@
 <?xml version="1.0" encoding="utf-8"?>
-<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
     xmlns:tools="http://schemas.android.com/tools"
     android:layout_width="match_parent"
-    android:layout_height="match_parent">
+    android:layout_height="match_parent"
+    android:fillViewport="true">
 
-    <ImageView
-        android:id="@+id/imageView13"
-        android:layout_width="541dp"
-        android:layout_height="484dp"
-        android:layout_marginBottom="513dp"
-        app:layout_constraintBottom_toBottomOf="parent"
-        app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintHorizontal_bias="0.5"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toTopOf="parent"
-        app:srcCompat="@drawable/top_background1" />
-
-    <TextView
-        android:id="@+id/resetpw"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:text="Reset Password"
-        android:textColor="#4B2987"
-        android:textSize="34sp"
-        android:textStyle="bold"
-        tools:layout_editor_absoluteX="89dp"
-        tools:layout_editor_absoluteY="476dp" />
-
-    <EditText
-        android:id="@+id/editTextText8"
-        android:layout_width="337dp"
-        android:layout_height="54dp"
-        android:ems="10"
-        android:inputType="text"
-        android:text="Re-Enter Password"
-        tools:layout_editor_absoluteX="57dp"
-        tools:layout_editor_absoluteY="756dp" />
-
-    <EditText
-        android:id="@+id/editTextText7"
-        android:layout_width="333dp"
-        android:layout_height="50dp"
-        android:ems="10"
-        android:inputType="text"
-        android:text="New Password"
-        tools:layout_editor_absoluteX="57dp"
-        tools:layout_editor_absoluteY="676dp" />
-
-    <EditText
-        android:id="@+id/editTextText6"
-        android:layout_width="336dp"
-        android:layout_height="49dp"
-        android:ems="10"
-        android:inputType="text"
-        android:text="Enter OTP"
-        tools:layout_editor_absoluteX="57dp"
-        tools:layout_editor_absoluteY="571dp" />
-
-    <TextView
-        android:id="@+id/textView4"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:text="OTP Code Was Sent To your Email !"
-        android:textColor="#129519"
-        tools:layout_editor_absoluteX="57dp"
-        tools:layout_editor_absoluteY="628dp" />
-
-    <ImageView
-        android:id="@+id/imageView14"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        app:srcCompat="@drawable/btn_arrow2"
-        tools:layout_editor_absoluteX="321dp"
-        tools:layout_editor_absoluteY="847dp" />
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
 
 
-    <!-- your theme color -->
-    android:background="?attr/selectableItemBackground" <!-- ripple effect -->
-    android:textAllCaps="false"
-    android:paddingStart="20dp"
-    android:paddingEnd="20dp"
-    android:paddingTop="10dp"
-    android:paddingBottom="10dp"
-    android:layout_gravity="center"/>
+        <ImageView
+            android:id="@+id/imageView13"
+            android:layout_width="541dp"
+            android:layout_height="484dp"
+            android:layout_marginBottom="513dp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.494"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintVertical_bias="0.0"
+            app:srcCompat="@drawable/top_background1" />
 
-    <TextView
-        android:id="@+id/sendOtpText"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:text="Send OTP Again"
-        android:textColor="#6A5ACD"
-        tools:layout_editor_absoluteX="57dp"
-        tools:layout_editor_absoluteY="828dp" />   <!-- matches purple theme -->
-    android:textStyle="bold"
-    android:textSize="14sp"
-    android:layout_marginTop="8dp"
-    android:clickable="true"
-    android:focusable="true"/>
+        <TextView
+            android:id="@+id/resetpw"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="24dp"
+            android:layout_marginTop="24dp"
+            android:layout_marginEnd="24dp"
+            android:layout_marginBottom="491dp"
+            android:text="@string/reset"
+            android:textColor="#4B2987"
+            android:textSize="34sp"
+            android:textStyle="bold"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.493"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/imageView13"
+            app:layout_constraintVertical_bias="0.0" />
+
+        <EditText
+            android:id="@+id/editTextText8"
+            android:layout_width="380dp"
+            android:layout_height="60dp"
+            android:layout_marginStart="24dp"
+            android:layout_marginTop="16dp"
+            android:layout_marginEnd="24dp"
+            android:layout_marginBottom="226dp"
+            android:ems="10"
+            android:inputType="textPassword"
+            android:text="Re-Enter Password"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.65"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/editTextText7"
+            app:layout_constraintVertical_bias="1.0" />
+
+        <EditText
+            android:id="@+id/editTextText6"
+            android:layout_width="380dp"
+            android:layout_height="61dp"
+            android:layout_marginStart="24dp"
+            android:layout_marginTop="24dp"
+            android:layout_marginEnd="24dp"
+            android:layout_marginBottom="405dp"
+            android:ems="10"
+            android:inputType="text"
+            android:text="Enter OTP"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/resetpw"
+            app:layout_constraintVertical_bias="1.0" />
+
+        <TextView
+            android:id="@+id/textView4"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="24dp"
+            android:layout_marginTop="4dp"
+            android:layout_marginEnd="24dp"
+            android:text="OTP Code Was Sent To your Email !"
+            android:textColor="#129519"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.497"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/editTextText6" />
+
+        <ImageView
+            android:id="@+id/fogo_pw_screen"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:layout_marginBottom="131dp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.931"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/editTextText8"
+            app:layout_constraintVertical_bias="0.0"
+            app:srcCompat="@drawable/btn_arrow2" />
+
+        <TextView
+            android:id="@+id/sendOtpText"
+            android:layout_width="133dp"
+            android:layout_height="32dp"
+            android:layout_marginStart="57dp"
+            android:layout_marginTop="828dp"
+            android:layout_marginEnd="290dp"
+            android:layout_marginBottom="150dp"
+            android:text="Send OTP Again"
+            android:textColor="#6A5ACD"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.625"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintVertical_bias="0.735" />
+
+        <EditText
+            android:id="@+id/editTextText7"
+            android:layout_width="380dp"
+            android:layout_height="58dp"
+            android:layout_marginStart="24dp"
+            android:layout_marginTop="16dp"
+            android:layout_marginEnd="24dp"
+            android:layout_marginBottom="301dp"
+            android:ems="10"
+            android:inputType="textPassword"
+            android:text="New Password"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.65"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/textView4"
+            app:layout_constraintVertical_bias="1.0" />
 
 
-
-
-</androidx.constraintlayout.widget.ConstraintLayout>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</ScrollView>
